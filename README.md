@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yashharie/yashharie/main/banner.jpg" width="100%" alt="Yaswini Harigowrirajan Banner" />
+<img src="https://raw.githubusercontent.com/yashharie/yashharie/main/banner-v2.jpg" width="100%" alt="Yaswini Harigowrirajan Banner" />
 
 </div>
 
