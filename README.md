@@ -2,12 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/yashharie/yashharie/main/banner.jpg" width="100%" alt="Yaswini Harigowrirajan Banner" />
 
-<br /><br />
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-yashwini--portfolio.vercel.app-dc2626?style=for-the-badge&logo=vercel&logoColor=white)](https://yashwini-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yaswini%20Harigowrirajan-18181b?style=for-the-badge&logo=linkedin&logoColor=ef4444)](https://www.linkedin.com/in/yaswini-harigowrirajan)
-[![Email](https://img.shields.io/badge/Email-yaswiniharie%40gmail.com-dc2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yaswiniharie@gmail.com)
-
 </div>
 
 ---
