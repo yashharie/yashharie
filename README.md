@@ -1,28 +1,38 @@
-<div align="center">
+<p align="center">
+  <a href="https://yashwini-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/yashharie/yashharie/main/banner-v2.jpg" width="100%" alt="Yaswini Harigowrirajan — AI Engineer Trainee & Full-Stack Software Developer" /></a>
+</p>
 
-<img src="https://raw.githubusercontent.com/yashharie/yashharie/main/banner-v2.jpg" width="100%" alt="Yaswini Harigowrirajan Banner" />
-
-</div>
+<p align="center">
+  <a href="https://yashwini-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-yashwini--portfolio.vercel.app-ff2a23?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yaswini-harigowrirajan"><img src="https://img.shields.io/badge/LinkedIn-Yaswini%20Harigowrirajan-0f0608?style=for-the-badge&logo=linkedin&logoColor=ff2a23" alt="LinkedIn" /></a>
+  <a href="mailto:yaswiniharie@gmail.com"><img src="https://img.shields.io/badge/Email-yaswiniharie%40gmail.com-ff2a23?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
 ### `01 //` ABOUT ME
 
-> I'm **Yaswini Harigowrirajan**, an IT graduate & **AI Engineer Trainee** at the **Secretariat of the Chief Secretary, Eastern Province** from Sri Lanka. I love turning ideas into impactful digital solutions through code, creativity, and continuous learning.
+> I'm **Yaswini Harigowrirajan**, an IT graduate & **AI Engineer Trainee** at the **Secretariat of the Chief Secretary, Eastern Province**, completing **HND IT** at **SLIATE — ATI Trincomalee**, based in **Trincomalee, Sri Lanka**.
+>
+> 🌐 **Languages:** Tamil *(Fluent)* · English *(Good working proficiency)* · Sinhala *(Basic)*
 
-- 🎓 **HND IT** — SLIATE, ATI Trincomalee *(2024 – 2026)*
-- 📍 **Trincomalee, Sri Lanka**
-- 🌐 **Languages:** Tamil *(Fluent)* · English *(Good working proficiency)* · Sinhala *(Basic)*
+```ts
+const yaswini = {
+  role: "AI Engineer Trainee | Full-Stack Software Developer",
+  workplace: "Secretariat of the Chief Secretary, Eastern Province",
+  education: "HND IT @ SLIATE — ATI Trincomalee (2024 – 2026)",
+  location: "Trincomalee, Sri Lanka",
+  focus: ["Full-Stack Web Systems", "AI Integration", "UI/UX & QA Testing"],
+};
+```
 
 ---
 
-### `02 //` TECHNICAL ARSENAL
+### `02 //` TECH STACK
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,laravel,python,go,rust,java,mysql,postgres&theme=dark&perline=10" alt="Technical Arsenal" />
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,laravel,python,go,rust,java,mysql,postgres,mongodb,prisma,tauri,svelte,figma,git,github&theme=dark&perline=7" alt="Tech Stack" />
+</p>
 
 ---
 
@@ -35,31 +45,25 @@
 | **03** | **TRISCRIPT** | Government inward-letter digitisation with multilingual OCR. | `Next.js` `Go` `PostgreSQL` `Redis` `OCR` |
 | **04** | **HEIMDALL** | Smart government connectivity monitoring system with live & historical map. | `Rust` `PostgreSQL` `SQLx` `GitHub Actions` |
 | **05** | **HEDWIG** | Centralised notification platform for email, SMS, OTPs & webhooks. | `Rust` `Axum` `MySQL` `SQLx` |
+| **06** | **TOME** | Web platform to manage daily activities, record work progress, and track growth. | `Next.js` `Go` `PostgreSQL` |
+| **07** | **ArcCore** | Collaborative learning and quiz application with secure sign-in & automated testing. | `Next.js` `React` `TypeScript` `PostgreSQL` `Prisma` |
+| **08** | **AI Horizon Feedback** | Trilingual public feedback platform for AI Horizon 2026 & Digital Ambition 2027. | `React` `TypeScript` `Laravel` `MySQL` |
+| **09** | **SIGNORA** | Digital document signing, approval, and verification system (QA testing & deployment). | `QA Testing` `Deployment` |
 
 ---
 
-### `04 //` CONTRIBUTION ACTIVITY
+### `04 //` GITHUB ACTIVITY
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashharie&bg_color=0f0608&color=c9b9b6&title_color=fff6f2&line=ff2a23&point=fff6f2&area=true&area_color=ff2a23&hide_border=true&radius=16&custom_title=Contribution%20graph" width="100%" alt="Contribution graph" />
+</p>
 
-<img src="https://raw.githubusercontent.com/yashharie/yashharie/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Crimson Contribution Snake" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=yashharie&background=0a0507&border=dc2626&stroke=dc2626&ring=ef4444&fire=ef4444&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ef4444&sideLabels=ef4444&dates=94a3b8" alt="GitHub Streak" />
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yashharie&hide_border=true&background=0f0608&border_radius=16&ring=ff2a23&fire=ff2a23&currStreakLabel=ff2a23&sideNums=fff6f2&currStreakNum=fff6f2&sideLabels=c9b9b6&dates=c9b9b6" width="100%" alt="GitHub streak" />
+</p>
 
 ---
 
-### `05 //` LET'S CONNECT
-
-<div align="center">
-
-*Ideas into code. Code into impact.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-yashharie-18181b?style=for-the-badge&logo=github&logoColor=ef4444)](https://github.com/yashharie)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yaswini--harigowrirajan-dc2626?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yaswini-harigowrirajan)
-[![Email](https://img.shields.io/badge/Email-yaswiniharie%40gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=ef4444)](mailto:yaswiniharie@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://yashwini-portfolio.vercel.app">yashwini-portfolio.vercel.app</a> · Trincomalee, Sri Lanka
+</p>
