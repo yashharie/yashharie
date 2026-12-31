@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0608,50:7042f8,100:ff2a23&height=90&section=header&animation=twinkling" width="100%" alt="Animated Wave" />
+</p>
+
+<p align="center">
   <a href="https://yashwini-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-yashwini--portfolio.vercel.app-ff2a23?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/yaswini-harigowrirajan"><img src="https://img.shields.io/badge/LinkedIn-Yaswini%20Harigowrirajan-0f0608?style=for-the-badge&logo=linkedin&logoColor=ff2a23" alt="LinkedIn" /></a>
   <a href="mailto:yaswiniharie@gmail.com"><img src="https://img.shields.io/badge/Email-yaswiniharie%40gmail.com-ff2a23?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
