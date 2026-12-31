@@ -10,11 +10,9 @@
 
 ---
 
-### `01 //` ABOUT ME
-
-> I'm **Yaswini Harigowrirajan**, an IT graduate & **AI Engineer Trainee** at the **Secretariat of the Chief Secretary, Eastern Province**, completing **HND IT** at **SLIATE — ATI Trincomalee**, based in **Trincomalee, Sri Lanka**.
->
-> 🌐 **Languages:** Tamil *(Fluent)* · English *(Good working proficiency)* · Sinhala *(Basic)*
+<p align="center">
+  <img src="https://raw.githubusercontent.com/yashharie/yashharie/main/assets/about.svg" width="100%" alt="About Yaswini" />
+</p>
 
 ```ts
 const yaswini = {
@@ -65,5 +63,5 @@ const yaswini = {
 ---
 
 <p align="center">
-  <a href="https://yashwini-portfolio.vercel.app">yashwini-portfolio.vercel.app</a> · Trincomalee, Sri Lanka
+  <a href="mailto:yaswiniharie@gmail.com"><img src="https://raw.githubusercontent.com/yashharie/yashharie/main/assets/footer.svg" width="100%" alt="Let's build something great. Email yaswiniharie@gmail.com" /></a>
 </p>

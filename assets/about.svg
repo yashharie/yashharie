@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170">
+  <rect width="900" height="170" rx="16" fill="#0f0608" stroke="#ff2a23" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="32" y="42" fill="#ff2a23" font-family="monospace" font-size="13" font-weight="bold">01 // ABOUT ME</text>
+  <text x="32" y="76" fill="#fff6f2" font-family="sans-serif" font-size="16" font-weight="600">I'm Yaswini Harigowrirajan — AI Engineer Trainee &amp; Full-Stack Software Developer.</text>
+  <text x="32" y="106" fill="#c9b9b6" font-family="sans-serif" font-size="14">Currently in industrial training at the Secretariat of the Chief Secretary, Eastern Province,</text>
+  <text x="32" y="128" fill="#c9b9b6" font-family="sans-serif" font-size="14">completing HND IT at SLIATE — ATI Trincomalee (2024 – 2026). Based in Trincomalee, Sri Lanka.</text>
+  <text x="32" y="152" fill="#ff2a23" font-family="monospace" font-size="12">Languages: Tamil (Fluent) · English (Good working proficiency) · Sinhala (Basic)</text>
+</svg>
