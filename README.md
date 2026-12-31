@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yashwini-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/yashharie/yashharie/main/portfolio-preview.jpg" width="100%" alt="Yaswini Harigowrirajan Live Portfolio Preview" /></a>
+  <a href="https://yashwini-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/yashharie/yashharie/main/assets/hero-space.svg" width="100%" alt="Yaswini Harigowrirajan Animated Space Portfolio" /></a>
 </p>
 
 <p align="center">
