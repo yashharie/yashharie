@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0608,50:7042f8,100:ff2a23&height=90&section=header&animation=twinkling" width="100%" alt="Animated Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:030014,50:7042f8,100:06b6d4&height=90&section=header&animation=twinkling" width="100%" alt="Animated Wave" />
 </p>
 
 <p align="center">
-  <a href="https://yashwini-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-yashwini--portfolio.vercel.app-ff2a23?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/yaswini-harigowrirajan"><img src="https://img.shields.io/badge/LinkedIn-Yaswini%20Harigowrirajan-0f0608?style=for-the-badge&logo=linkedin&logoColor=ff2a23" alt="LinkedIn" /></a>
-  <a href="mailto:yaswiniharie@gmail.com"><img src="https://img.shields.io/badge/Email-yaswiniharie%40gmail.com-ff2a23?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://yashwini-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-yashwini--portfolio.vercel.app-7042f8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yaswini-harigowrirajan"><img src="https://img.shields.io/badge/LinkedIn-Yaswini%20Harigowrirajan-06b6d4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yaswiniharie@gmail.com"><img src="https://img.shields.io/badge/Email-yaswiniharie%40gmail.com-7042f8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -57,11 +57,11 @@ const yaswini = {
 ### `04 //` GITHUB ACTIVITY
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashharie&bg_color=0f0608&color=c9b9b6&title_color=fff6f2&line=ff2a23&point=fff6f2&area=true&area_color=ff2a23&hide_border=true&radius=16&custom_title=Contribution%20graph" width="100%" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashharie&bg_color=030014&color=38bdf8&title_color=ffffff&line=a855f7&point=06b6d4&area=true&area_color=7042f8&hide_border=true&radius=16&custom_title=Contribution%20graph" width="100%" alt="Contribution graph" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yashharie&hide_border=true&background=0f0608&border_radius=16&ring=ff2a23&fire=ff2a23&currStreakLabel=ff2a23&sideNums=fff6f2&currStreakNum=fff6f2&sideLabels=c9b9b6&dates=c9b9b6" width="100%" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=yashharie&hide_border=true&background=030014&border_radius=16&ring=38bdf8&fire=a855f7&currStreakLabel=38bdf8&sideNums=ffffff&currStreakNum=ffffff&sideLabels=cbd5e1&dates=94a3b8" width="100%" alt="GitHub streak" />
 </p>
 
 ---
