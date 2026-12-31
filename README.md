@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yashwini-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/yashharie/yashharie/main/banner-v2.jpg" width="100%" alt="Yaswini Harigowrirajan" /></a>
+  <a href="https://yashwini-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/yashharie/yashharie/main/portfolio-preview.jpg" width="100%" alt="Yaswini Harigowrirajan Live Portfolio Preview" /></a>
 </p>
 
 <p align="center">
