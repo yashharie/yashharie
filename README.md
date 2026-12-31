@@ -37,8 +37,8 @@ const yaswini = {
 
 <div align="center">
 
-<!-- 3D Contribution Snake / Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashharie&bg_color=030014&color=38bdf8&line=7042f8&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+<!-- Wavy Up-Down Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashharie&bg_color=030014&color=38bdf8&line=a855f7&point=06b6d4&area=true&area_color=7042f8&radius=16&hide_border=true&custom_title=Contribution%20Wave" width="100%" alt="Contribution Wave Graph" />
 
 <br />
 
