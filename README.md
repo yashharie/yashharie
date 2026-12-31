@@ -33,17 +33,17 @@ const yaswini = {
 
 ---
 
-### 📊 3D GitHub Activity & Stats
+### 📊 Animated Space Wave & GitHub Stats
 
 <div align="center">
 
-<!-- Wavy Up-Down Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashharie&bg_color=030014&color=38bdf8&line=a855f7&point=06b6d4&area=true&area_color=7042f8&radius=16&hide_border=true&custom_title=Contribution%20Wave" width="100%" alt="Contribution Wave Graph" />
+<!-- Continuously Animated Waving Divider -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030014,50:7042f8,100:06b6d4&height=120&section=header&animation=twinkling" width="100%" alt="Animated Wave" />
 
 <br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=yashharie&show_icons=true&bg_color=030014&title_color=38bdf8&icon_color=7042f8&text_color=e2e8f0&border_color=7042f8" height="170" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashharie&layout=compact&bg_color=030014&title_color=38bdf8&text_color=e2e8f0&border_color=7042f8" height="170" alt="Top Languages" />
+<!-- Reliable GitHub Streak Stats -->
+<img src="https://streak-stats.demolab.com?user=yashharie&background=030014&border=7042f8&stroke=7042f8&ring=38bdf8&fire=a855f7&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=38bdf8&dates=94a3b8" alt="GitHub Streak" />
 
 </div>
 
