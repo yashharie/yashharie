@@ -37,8 +37,8 @@ const yaswini = {
 
 <div align="center">
 
-<!-- Continuously Animated Waving Divider -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030014,50:7042f8,100:06b6d4&height=120&section=header&animation=twinkling" width="100%" alt="Animated Wave" />
+<!-- Animated Contribution Snake (Purple & Cyan Space Theme) -->
+<img src="https://raw.githubusercontent.com/yashharie/yashharie/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 
 <br />
 
